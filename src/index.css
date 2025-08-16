@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@plugin "daisyui";
+.clip-diagonal {
+  clip-path: polygon(
+    0 5%,
+    100% 0%,
+    100% 95%,
+    0% 100%
+  );
+}
+
