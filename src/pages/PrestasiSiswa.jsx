@@ -35,9 +35,8 @@ const PrestasiSiswa = () => {
       <div className="text-center text-white px-4 pt-12">
         <h1 className="text-3xl md:text-4xl font-bold">Prestasi Siswa</h1>
         <p className="mt-3 max-w-2xl mx-auto text-sm md:text-base opacity-80">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
-          dictum, urna at cursus dictum, enim erat cursus erat, nec dictum urna
-          enim at enim.{" "}
+          Lihat kumpulan juara dan pencapaian siswa PPLG — bukti kerja keras dan
+          kreativitas mereka. Siapa tau kamu termotivasi buat ikutan next!
         </p>
       </div>
 
@@ -81,7 +80,7 @@ const PrestasiSiswa = () => {
           ))}
         </div>
       </div>
-       <div className="w-[40%] sm:w-auto text-center text-white px-8 py-4 mt-20 max-w-[300px] mx-auto rounded-xl bg-white/25 border border-white/40 backdrop-blur-lg backdrop-saturate-150 drop-shadow-md relative">
+      <div className="w-[40%] sm:w-auto text-center text-white px-8 py-4 mt-20 max-w-[300px] mx-auto rounded-xl bg-white/25 border border-white/40 backdrop-blur-lg backdrop-saturate-150 drop-shadow-md relative">
         <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-white/5 rounded-xl pointer-events-none"></div>
         <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-white/60 to-transparent"></div>
         <div className="absolute inset-0 rounded-xl shadow-inner pointer-events-none"></div>

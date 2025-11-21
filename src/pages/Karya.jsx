@@ -38,9 +38,8 @@ const Karya = () => {
       <div className="text-center px-4 pt-12">
         <h1 className="text-3xl md:text-4xl font-urbanist font-bold">Karya</h1>
         <p className="mt-3 max-w-2xl mx-auto text-sm md:text-base opacity-80">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
-          vehicula, felis eget venenatis tincidunt, libero ipsum aliquam justo,
-          in varius mauris est et ligula.
+          Kumpulan project dan portfolio siswa PPLG — dari app kecil sampai game
+          seru. Cek karya mereka, siapa tau ada inspirasi buat projectmu.
         </p>
       </div>
 

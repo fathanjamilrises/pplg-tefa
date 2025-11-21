@@ -47,71 +47,70 @@ const Codebar = () => {
         <div className="grid md:grid-cols-2 gap-10 items-center">
           {/* Deskripsi */}
           <p className="text-lg leading-relaxed">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
-            vehicula, felis eget venenatis tincidunt, libero ipsum aliquam
-            justo, in varius mauris est et ligula. Integer vel diam sed sapien
-            fermentum suscipit.
+            Codebar tuh komunitas coding yang asik buat belajar bareng, ngulik
+            teknologi, dan ngerjain mini project. Cocok buat yang mau upgrade
+            skill, ketemu temen sesama dev, atau sekedar nyari inspirasi.
           </p>
           {/* Card Gambar */}
           <div className="bg-white/20 backdrop-blur-lg rounded-xl shadow-lg h-48 border border-white/30"></div>
         </div>
       </div>
-         {/* Anggota */}
-        <div className="mt-20">
-          <h2 className="text-2xl font-bold font-urbanist text-center text-white mb-12">
-            Anggota
-          </h2>
-          {/* Grid Card Custom */}
-          <div className="max-w-6xl mx-auto px-4 py-12 grid gap-8">
-            {/* Satu card di atas */}
-            <div className="flex justify-center">
-              <GreenCard data={dataOrganisasi[0]} />
-            </div>
-
-            {/* Satu card di tengah */}
-            <div className="flex justify-center">
-              <GreenCard data={dataOrganisasi[1]} />
-            </div>
-
-            {/* Grid bawah */}
-            <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-3 justify-items-center">
-              {dataOrganisasi.slice(2).map((data, index) => (
-                <GreenCard key={index} data={data} />
-              ))}
-            </div>
+      {/* Anggota */}
+      <div className="mt-20">
+        <h2 className="text-2xl font-bold font-urbanist text-center text-white mb-12">
+          Anggota
+        </h2>
+        {/* Grid Card Custom */}
+        <div className="max-w-6xl mx-auto px-4 py-12 grid gap-8">
+          {/* Satu card di atas */}
+          <div className="flex justify-center">
+            <GreenCard data={dataOrganisasi[0]} />
           </div>
-        </div>
-        {/* Kegiatan */}
-        <div className="mt-20">
-          <h2 className="text-2xl font-bold font-urbanist text-white text-center mb-12">
-            Kegiatan
-          </h2>
-          {/* Grid Costum Card Kegiatan */}
-          <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-3 p-8  ">
-            {[
-              "https://via.placeholder.com/400x200",
-              "https://via.placeholder.com/400x200",
-              "https://via.placeholder.com/400x200",
-              "https://via.placeholder.com/400x200",
-              "https://via.placeholder.com/400x200",
-              "https://via.placeholder.com/400x200",
-            ].map((src, i) => (
-              <div
-                key={i}
-                className="bg-white/20 backdrop-blur-lg rounded-xl shadow-lg h-48 border border-white/30 overflow-hidden"
-              >
-                <img
-                  src={src}
-                  alt={`Kegiatan ${i + 1}`}
-                  className="w-full h-full object-cover"
-                />
-              </div>
+
+          {/* Satu card di tengah */}
+          <div className="flex justify-center">
+            <GreenCard data={dataOrganisasi[1]} />
+          </div>
+
+          {/* Grid bawah */}
+          <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-3 justify-items-center">
+            {dataOrganisasi.slice(2).map((data, index) => (
+              <GreenCard key={index} data={data} />
             ))}
           </div>
         </div>
+      </div>
+      {/* Kegiatan */}
+      <div className="mt-20">
+        <h2 className="text-2xl font-bold font-urbanist text-white text-center mb-12">
+          Kegiatan
+        </h2>
+        {/* Grid Costum Card Kegiatan */}
+        <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-3 p-8  ">
+          {[
+            "https://via.placeholder.com/400x200",
+            "https://via.placeholder.com/400x200",
+            "https://via.placeholder.com/400x200",
+            "https://via.placeholder.com/400x200",
+            "https://via.placeholder.com/400x200",
+            "https://via.placeholder.com/400x200",
+          ].map((src, i) => (
+            <div
+              key={i}
+              className="bg-white/20 backdrop-blur-lg rounded-xl shadow-lg h-48 border border-white/30 overflow-hidden"
+            >
+              <img
+                src={src}
+                alt={`Kegiatan ${i + 1}`}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
 
-        {/* Footer */}
-        <Footer />
+      {/* Footer */}
+      <Footer />
     </div>
   );
 };

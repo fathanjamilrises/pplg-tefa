@@ -2,7 +2,6 @@ import Footer from "../components/Footer";
 import GreenCard from "../components/GreenCard";
 import Navbar from "../components/Navbar";
 
-
 const Instruktur = () => {
   const dataInstruktur = [
     {
@@ -71,8 +70,8 @@ const Instruktur = () => {
       <div className="text-center text-white px-4 pt-12">
         <h1 className="text-3xl md:text-4xl font-bold">Instruktur</h1>
         <p className="mt-3 max-w-2xl mx-auto text-sm md:text-base opacity-80">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
-          vehicula felis eget venenatis tincidunt.
+          Kenalan sama instruktur kita — para practitioner dan guru yang asik
+          ngajarnya. Mereka siap bantu kamu dari dasar sampe proyek nyata.
         </p>
       </div>
 

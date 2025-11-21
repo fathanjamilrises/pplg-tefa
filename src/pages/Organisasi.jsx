@@ -18,10 +18,9 @@ const Organisasi = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           {/* Deskripsi */}
           <p className="text-sm sm:text-lg leading-relaxed text-gray-700 ">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
-            vehicula, felis eget venenatis tincidunt, libero ipsum aliquam
-            justo, in varius mauris est et ligula. Integer vel diam sed sapien
-            fermentum suscipit.
+            Organisasi di PPLG itu tempat buat ngembangin minat: coding, game
+            dev, desain, dan lain-lain. Gabung, ikutan acara, dan collab bareng
+            temen-temen.
           </p>
 
           {/* Card Gambar */}
@@ -40,11 +39,12 @@ const Organisasi = () => {
         <div className="bg-gradient-to-br from-[#2A9D8F] to-[#ADEBDD] rounded-xl shadow-lg p-6 text-white">
           <h2 className="text-2xl font-bold font-urbanist mb-3">Himpunan</h2>
           <p className="mb-4">
-            Himpunan adalah organisasi mahasiswa yang mewadahi aspirasi, minat,
+            Himpunan adalah organisasi siswa yang mewadahi aspirasi, minat,
             dan bakat di lingkungan kampus. Berfungsi sebagai sarana komunikasi
             dan pengembangan diri anggota.
           </p>
-          <Link to="/organisasi/himpunan"
+          <Link
+            to="/organisasi/himpunan"
             className="px-4 py-2 rounded-2xl font-semibold transition 
       bg-white/20 backdrop-blur-md border border-white/30 shadow-lg hover:bg-white/30"
           >
@@ -58,9 +58,10 @@ const Organisasi = () => {
             <h2 className="text-xl font-bold font-urbanist mb-3">Codebar</h2>
             <p className="mb-4">
               Codebar adalah komunitas coding yang berfokus pada pengembangan
-              keterampilan pemrograman untuk mahasiswa dari berbagai jurusan.
+              keterampilan pemrograman untuk siswa dari berbagai jurusan.
             </p>
-            <Link to="/organisasi/codebar"
+            <Link
+              to="/organisasi/codebar"
               className="px-4 py-2 rounded-2xl font-semibold transition 
       bg-white/20 backdrop-blur-md border border-white/30 shadow-lg hover:bg-white/30"
             >
@@ -71,10 +72,11 @@ const Organisasi = () => {
           <div className="bg-gradient-to-br from-[#2A9D8F] to-[#ADEBDD] rounded-xl shadow-lg p-6 text-white">
             <h2 className="text-xl font-bold font-urbanist mb-3">Codeplay</h2>
             <p className="mb-4">
-              Codeplay adalah wadah kreatif untuk mahasiswa yang ingin
+              Codeplay adalah wadah kreatif untuk siswa yang ingin
               menggabungkan pemrograman dengan game development dan animasi.
             </p>
-            <Link to="/organisasi/codeplay"
+            <Link
+              to="/organisasi/codeplay"
               className="px-4 py-2 rounded-2xl font-semibold transition 
       bg-white/20 backdrop-blur-md border border-white/30 shadow-lg hover:bg-white/30"
             >

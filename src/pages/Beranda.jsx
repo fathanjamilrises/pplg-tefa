@@ -191,7 +191,7 @@ const Beranda = () => {
               key={index}
               src={mitra}
               alt={`Mitra ${index + 1}`}
-              className="w-full h-10 object-contain"
+              className="w-full h-10 object-contain grayscale-100"
             />
           ))}
         </div>

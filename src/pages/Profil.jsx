@@ -12,25 +12,25 @@ const Profil = () => {
         <h1 className="text-4xl font-bold font-urbanist text-center mb-12">
           Profil
         </h1>
-        <div className="grid md:grid-cols-2 gap-10 items-center">
+        <div className="grid md:grid-cols-2 gap-10">
           {/* Card Gambar */}
           <div className="bg-white/20 backdrop-blur-lg rounded-xl shadow-lg h-48 border border-white/30"></div>
 
           {/* Deskripsi */}
           <p className="text-sm md:text-lg leading-relaxed">
-            PPLG (Pengembangan Perangkat Lunak dan Gim) adalah jurusan di
-            SMKN&nbsp;4 Tasikmalaya yang berdiri sejak 2014, sebelumnya dikenal
-            dengan nama RPL.
+            PPLG itu singkatnya jurusan buat yang doyan ngoding dan bikin game
+            di SMKN&nbsp;4 Tasikmalaya — udah jalan sejak 2014 (dulu RPL).
             <br />
             <br />
-            Dalam bahasa Inggris, PPLG disebut{" "}
+            Kalo dalam Bahasa Inggris namanya{" "}
             <span className="font-semibold">
               Software and Game Development
             </span>{" "}
-            (SGD). Program ini membekali siswa dengan 3 konsentrasi utama:{" "}
+            (SGD). Di sini kamu bakal nyobain tiga fokus seru:{" "}
             <span className="font-semibold">Software Development</span>,{" "}
             <span className="font-semibold">Game Development</span>, dan{" "}
-            <span className="font-semibold">SIJA</span>.
+            <span className="font-semibold">SIJA</span> — intinya siapin skill
+            biar bisa ngembangin aplikasi, game, atau sistem yang kece.
           </p>
         </div>
       </div>
@@ -55,30 +55,30 @@ const Profil = () => {
             {/* Kanan: Penjelasan */}
             <div className="space-y-4 text-sm sm:text-base leading-relaxed">
               <p>
-                <span className="font-bold">P</span> = <b>PPLG</b>,{" "}
-                <b>Pengembang Perangkat Lunak & Gim</b>, dan juga{" "}
-                <b>Programming</b>.
+                <span className="font-bold">P</span> = <b>PPLG</b> — singkatan
+                dari Pengembangan Perangkat Lunak & Gim, dan ya, inti dari
+                programming juga.
               </p>
               <p>
-                Huruf <b>P</b> dipecah menjadi dua bentuk dasar: <b>persegi</b>{" "}
-                dan <b>lingkaran</b> — simbol dari desain aplikasi maupun gim
-                yang selalu berawal dari bentuk sederhana.
+                Bentuk <b>P</b>nya digabungin antara <b>persegi</b> dan
+                <b> lingkaran</b> — ngasih tau kalau desain dan logika itu
+                dimulai dari hal simpel sebelum jadi sesuatu yang keren.
               </p>
               <p>
-                <b>Transparan</b> melambangkan keterbukaan, kolaborasi, dan
-                semangat membangun proyek bersama.
+                <b>Transparan</b> di logo nunjukin budaya kita: open,
+                kolaboratif, dan suka ngebangun proyek bareng.
               </p>
 
               <div>
                 <h3 className="font-semibold text-lg mb-2">Warna</h3>
                 <ul className="list-disc list-inside space-y-1">
                   <li>
-                    <span className="font-bold">Hijau</span> =
-                    Tumbuh & Berkembang
+                    <span className="font-bold">Hijau</span> = Tumbuh &
+                    berkembang (progress terus)
                   </li>
                   <li>
-                    <span className="font-bold">Biru</span> =
-                    Kepercayaan & Stabilitas
+                    <span className="font-bold">Biru</span> = Kepercayaan &
+                    stabilitas (bisa diandalkan)
                   </li>
                 </ul>
               </div>
@@ -86,12 +86,12 @@ const Profil = () => {
               <div>
                 <h3 className="font-semibold text-lg mb-2">Ciri Khas</h3>
                 <ul className="list-disc list-inside space-y-1">
-                  <li>P miring 11.5°</li>
-                  <li>Ujung huruf P membulat (rounded)</li>
-                  <li>Bayangan transparan</li>
+                  <li>P miring 11.5° (buat gaya)</li>
+                  <li>Ujung huruf P rounded biar ramah</li>
+                  <li>Bayangan transparan — feel modern</li>
                   <li>
-                    Selain huruf P, bentuk ini juga menyerupai{" "}
-                    game pertama di komputer yakni <b>Pong!</b>
+                    Bentuknya juga ngingetin game klasik <b>Pong</b> — nod ke
+                    sejarah gaming.
                   </li>
                 </ul>
               </div>

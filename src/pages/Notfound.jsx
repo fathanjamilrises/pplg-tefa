@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 
 const NotFound = () => {
@@ -10,7 +9,7 @@ const NotFound = () => {
           404
         </h1>
         <p className="text-lg sm:text-2xl font-poppins text-[#2AA197] mt-4">
-          Oops! Halaman yang kamu cari tidak ditemukan.
+          Wah, gak nemu nih — halaman yang kamu cari nggak ketemu.
         </p>
 
         <Link

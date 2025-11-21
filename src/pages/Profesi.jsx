@@ -1,3 +1,4 @@
+import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
 const profesiList = [
   {
@@ -26,40 +27,42 @@ const Profesi = () => {
       <div className="text-center text-white px-4 pt-12">
         <h1 className="text-3xl md:text-4xl font-bold">Profesi</h1>
         <p className="mt-3 max-w-2xl mx-auto text-sm md:text-base opacity-80">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
-          vehicula felis eget venenatis tincidunt.
+          Intip prospek kerja buat lulusan PPLG — dari developer, designer,
+          sampai yang kerja di tim game. Biar kamu tau jalan karier yang bisa
+          ditempuh.
         </p>
       </div>
       {/* Profesi Card */}
       {/* List Card */}
-            <div className="max-w-6xl mx-auto px-6 py-12 space-y-10">
-              {profesiList.map((item, idx) => (
-                <div
-                  key={idx}
-                  className="flex flex-col md:flex-row items-center md:items-start rounded-lg overflow-hidden"
-                >
-                  {/* Gambar */}
-                  <div className="w-full md:w-1/3">
-                    <img
-                      src={item.img}
-                      alt={item.title}
-                      className="w-full h-48 md:h-full object-cover"
-                    />
-                  </div>
-      
-                  {/* Konten */}
-                  <div className="w-full md:w-2/3 p-6 flex flex-col justify-center">
-                    <h2 className="text-xl font-bold font-urbanist text-white">
-                      {item.titleJob}
-                    </h2>
-                    <p className=" text-sm md:text-base mt-2 text-white">
-                      {item.desc}
-                    </p>
-      
-                  </div>
-                </div>
-              ))}
+      <div className="max-w-6xl mx-auto px-6 py-12 space-y-10">
+        {profesiList.map((item, idx) => (
+          <div
+            key={idx}
+            className="flex flex-col md:flex-row items-center md:items-start rounded-lg overflow-hidden"
+          >
+            {/* Gambar */}
+            <div className="w-full md:w-1/3">
+              <img
+                src={item.img}
+                alt={item.title}
+                className="w-full h-48 md:h-full object-cover"
+              />
             </div>
+
+            {/* Konten */}
+            <div className="w-full md:w-2/3 p-6 flex flex-col justify-center">
+              <h2 className="text-xl font-bold font-urbanist text-white">
+                {item.titleJob}
+              </h2>
+              <p className=" text-sm md:text-base mt-2 text-white">
+                {item.desc}
+              </p>
+            </div>
+          </div>
+        ))}
+      </div>
+      {/* Footer */}
+      <Footer />
     </div>
   );
 };
